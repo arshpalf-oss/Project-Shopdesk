@@ -1,0 +1,34 @@
+{
+  "name": "shopdesk",
+  "version": "3.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server/index.js",
+    "dev:client": "vite --port 5173 --host 0.0.0.0 --proxy '/api':'http://127.0.0.1:8787'",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js",
+    "test:smoke": "node tests/smoke.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.8.0",
+    "zod": "^4.1.0",
+    "qrcode": "^1.5.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.3.0",
+    "framer-motion": "^11.11.0",
+    "lucide-react": "^1.0.0",
+    "canvas-confetti": "^1.9.3",
+    "cookie": "^0.5.0",
+    "crypto": "^1.0.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.0",
+    "vite": "^6.0.0",
+    "jsdom": "^25.0.0",
+    "esbuild": "^0.24.0"
+  }
+}
